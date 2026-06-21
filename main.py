@@ -1,5 +1,6 @@
 import streamlit as st
 from streamlit_extras.let_it_rain import rain
+from streamlit_lottie import st_lottie
 
 
 st.title("This is my blogpost 🥳")
@@ -28,10 +29,7 @@ if st.button('click me'):
       emoji='🍿',
       font_size=100,
       falling_speed=5,
-      animation_length="10"
+      animation_length=1
 
    )
 
-
-st.image('https://cdn.britannica.com/36/234736-050-4AC5B6D5/Scottish-fold-cat.jpg')
-st.image('https://media1.giphy.com/media/v1.Y2lkPTZjMDliOTUyNThtZ2RxY2dkZGY0cTVhZ2hlYmowc2R2NzJ3eThraHpyaTFibnMydyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Ev477g37MJORyOWfdG/giphy-downsized-medium.gif')
